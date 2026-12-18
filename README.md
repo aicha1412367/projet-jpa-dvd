@@ -9,7 +9,7 @@
 | `03_insert_film.sql` | I-2 : insertion d'un nouveau film |
 | `TestJpa/` | I-4 et I-5 : projet JPA standalone (EclipseLink), entités, `ListActeur` |
 | `GestionBoutiques/` | II-2 et II-3 : projet Spring Boot conçu from scratch |
-| `docs/diagramme/` | II-4 : schéma exporté en PNG et PDF (+ script de génération) |
+| `docs/diagramme/` | II-4 : diagramme MySQL Workbench (PNG) et schéma par zones (PNG, PDF, script) |
 | `docs/schema_genere_partie2.sql` | DDL généré automatiquement par Hibernate |
 | `docs/sorties/` | Sorties console des programmes |
 
@@ -285,9 +285,13 @@ Le schéma généré a été extrait de la base par reverse engineering (lecture
 * `docs/diagramme/schema_gestion_boutiques.pdf`
 * script : `docs/diagramme/genere_diagramme.py`
 
-Méthode équivalente avec MySQL Workbench : *Database → Reverse Engineer…* → connexion locale → cocher `gb_client`, `gb_boutique`, `gb_stock` → *Execute*, puis *File → Export → Export as PNG / PDF*.
+**Avec MySQL Workbench** : *Database → Reverse Engineer…* → connexion « Local instance MySQL80 » → cocher `gb_client`, `gb_boutique`, `gb_stock` → *Import MySQL Table Objects* → *Execute* → *Arrange → Autolayout* → *File → Export → Export as PNG*. Le diagramme EER obtenu (20 tables) est dans `docs/diagramme/schema_workbench.png` :
 
-![Schéma GestionBoutiques](docs/diagramme/schema_gestion_boutiques.png)
+![Diagramme EER MySQL Workbench](docs/diagramme/schema_workbench.png)
+
+Le même schéma, présenté avec une zone de couleur par schéma comme le diagramme de l'énoncé :
+
+![Schéma GestionBoutiques par schéma](docs/diagramme/schema_gestion_boutiques.png)
 
 ---
 
