@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<persistence xmlns="https://jakarta.ee/xml/ns/persistence"
+             xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+             xsi:schemaLocation="https://jakarta.ee/xml/ns/persistence
+             https://jakarta.ee/xml/ns/persistence/persistence_3_2.xsd"
+             version="3.2">
+
+    <persistence-unit name="DvdPU" transaction-type="RESOURCE_LOCAL">
+        <provider>org.eclipse.persistence.jpa.PersistenceProvider</provider>
+
+        <!-- schema client -->
+        <class>sn.edu.ept.testjpa.entities.Country</class>
+        <class>sn.edu.ept.testjpa.entities.City</class>
+        <class>sn.edu.ept.testjpa.entities.Address</class>
+        <class>sn.edu.ept.testjpa.entities.Customer</class>
+        <!-- schema boutique -->
+        <class>sn.edu.ept.testjpa.entities.Store</class>
+        <class>sn.edu.ept.testjpa.entities.Staff</class>
+        <class>sn.edu.ept.testjpa.entities.Rental</class>
+        <class>sn.edu.ept.testjpa.entities.Payment</class>
+        <!-- schema stock -->
+        <class>sn.edu.ept.testjpa.entities.Language</class>
+        <class>sn.edu.ept.testjpa.entities.Category</class>
+        <class>sn.edu.ept.testjpa.entities.Actor</class>
+        <class>sn.edu.ept.testjpa.entities.Film</class>
+        <class>sn.edu.ept.testjpa.entities.FilmText</class>
+        <class>sn.edu.ept.testjpa.entities.FilmActor</class>
+        <class>sn.edu.ept.testjpa.entities.FilmCategory</class>
+        <class>sn.edu.ept.testjpa.entities.Inventory</class>
+        <exclude-unlisted-classes>true</exclude-unlisted-classes>
+
+        <properties>
+            <property name="jakarta.persistence.jdbc.driver" value="com.mysql.cj.jdbc.Driver"/>
+            <!-- Aucun schema par defaut : chaque entite precise son schema (client, boutique, stock).
+                 yearIsDateType=false : la colonne YEAR est renvoyee comme un nombre. -->
+            <property name="jakarta.persistence.jdbc.url"
+                      value="jdbc:mysql://localhost:3306/stock?yearIsDateType=false&amp;serverTimezone=UTC"/>
+            <property name="jakarta.persistence.jdbc.user" value="root"/>
+            <!-- mot de passe : variable d environnement DB_PASSWORD (voir JpaUtil) -->
+            <property name="jakarta.persistence.jdbc.password" value=""/>
+
+            <!-- IMPORTANT : base existante restauree => aucune generation de schema -->
+            <property name="jakarta.persistence.schema-generation.database.action" value="none"/>
+
+            <property name="eclipselink.target-database" value="MySQL"/>
+            <property name="eclipselink.logging.level" value="SEVERE"/>
+            <property name="eclipselink.weaving" value="false"/>
+        </properties>
+    </persistence-unit>
+</persistence>

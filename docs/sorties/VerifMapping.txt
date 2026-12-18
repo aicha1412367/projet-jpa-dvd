@@ -1,0 +1,27 @@
+=== Nombre de lignes par entite ===
+Country        :    109
+City           :    600
+Address        :    603
+Customer       :    599
+Store          :      2
+Staff          :      2
+Rental         :  16044
+Payment        :  16044
+Language       :      6
+Category       :     16
+Actor          :    200
+Film           :   1001
+FilmText       :   1001
+FilmActor      :   5464
+FilmCategory   :   1001
+Inventory      :   4581
+
+=== Dernier film (I-2) ===
+1001 - THIES POLYTECHNIQUE (2026, PG-13, langue : English)
+  acteur    : PENELOPE GUINESS
+  acteur    : NICK WAHLBERG
+  categorie : Drama
+  film_text : THIES POLYTECHNIQUE
+
+=== Jointure inter-schemas (client -> boutique -> client) ===
+MARY SMITH | boutique 1 geree par Mike | ville : Sasebo, Japan
