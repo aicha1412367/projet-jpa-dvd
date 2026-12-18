@@ -1,7 +1,7 @@
 # Projet JEE / JPA – Boutique de DVD
 
 **École Polytechnique de Thiès – DIC2 GIT 2026/2027 – Dr Samba SIDIBE**
-**Étudiant(e) :** _Prénom NOM_ — **Date :** 18/12/2026
+**Étudiant(e) :** _Aicha GADJI_ — **Date :** 18/12/2026
 
 | Dossier / fichier | Contenu |
 |---|---|
